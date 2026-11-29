@@ -1,0 +1,45 @@
+{
+  "configurations": [
+    {
+      "name": "Arduino ESP32 (Arduino IDE)",
+      "compilerPath": "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp-x32/2601/bin/xtensa-esp-elf-g++.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cStandard": "c17",
+      "cppStandard": "gnu++17",
+      "includePath": [
+        "${workspaceFolder}/esp32/ArecaBotSoilMoisture",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/cores/esp32",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/variants/esp32",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/HTTPClient/src",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Network/src",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/NetworkClientSecure/src",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/WiFi/src",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp32-libs/3.3.12/include",
+        "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp32-libs/3.3.12/qio_qspi/include"
+      ],
+      "defines": [
+        "ARDUINO=10607",
+        "ARDUINO_ARCH_ESP32",
+        "ARDUINO_ESP32_DEV",
+        "ARDUINO_BOARD=\"ESP32_DEV\"",
+        "ARDUINO_VARIANT=\"esp32\"",
+        "ESP32=ESP32"
+      ],
+      "browse": {
+        "limitSymbolsToIncludedHeaders": true,
+        "path": [
+          "${workspaceFolder}/esp32/ArecaBotSoilMoisture",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/cores/esp32",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/variants/esp32",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/HTTPClient/src",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Network/src",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/NetworkClientSecure/src",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/WiFi/src",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp32-libs/3.3.12/include",
+          "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp32-libs/3.3.12/qio_qspi/include"
+        ]
+      }
+    }
+  ],
+  "version": 4
+}
